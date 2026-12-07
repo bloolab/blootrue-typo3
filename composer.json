@@ -1,0 +1,21 @@
+{
+    "name": "bloolab/blootrue",
+    "type": "typo3-cms-extension",
+    "description": "BlooTrue Reviews: show your BlooTrue reviews widgets, Work Showcase and photo quote forms as a content element.",
+    "keywords": ["TYPO3", "reviews", "google reviews", "testimonials", "widget"],
+    "homepage": "https://www.blootrue.com",
+    "license": "GPL-2.0-or-later",
+    "authors": [{ "name": "BlooLab Technologies Inc.", "role": "Developer", "homepage": "https://www.blootrue.com" }],
+    "support": { "email": "info@blootrue.com" },
+    "require": {
+        "php": "^8.2",
+        "typo3/cms-core": "^13.4 || ^14.3",
+        "typo3/cms-frontend": "^13.4 || ^14.3"
+    },
+    "autoload": {
+        "psr-4": { "BlooLab\\Blootrue\\": "Classes/" }
+    },
+    "extra": {
+        "typo3/cms": { "extension-key": "blootrue" }
+    }
+}
