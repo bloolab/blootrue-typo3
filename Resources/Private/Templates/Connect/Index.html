@@ -1,0 +1,24 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Module" />
+<f:section name="Content">
+    <h1>BlooTrue</h1>
+    <f:if condition="{connected}">
+        <f:then>
+            <p>Connected to <strong>{name}</strong> ({plan}).</p>
+            <table class="table table-striped">
+                <thead><tr><th>Widget</th><th>Type</th><th>ID</th></tr></thead>
+                <tbody>
+                    <f:for each="{widgets}" as="w"><tr><td>{w.name}</td><td>{w.type}</td><td>{w.id}</td></tr></f:for>
+                </tbody>
+            </table>
+            <p>Place one: add a <em>BlooTrue widget</em> content element to a page and pick it from the list.</p>
+            <form method="post" action="{refreshUri}" style="display:inline"><input type="hidden" name="formToken" value="{formToken}" /><button type="submit" class="btn btn-default">Refresh list</button></form>
+            <form method="post" action="{disconnectUri}" style="display:inline"><input type="hidden" name="formToken" value="{formToken}" /><button type="submit" class="btn btn-default">Disconnect</button></form>
+        </f:then>
+        <f:else>
+            <p>Connect your BlooTrue account to pick your widgets from a list in the <em>BlooTrue widget</em> content element. No code to copy. You sign in to BlooTrue and approve this site; it can only see your widgets' names.</p>
+            <form method="post" action="{startUri}"><input type="hidden" name="formToken" value="{formToken}" /><button type="submit" class="btn btn-primary">Connect BlooTrue</button></form>
+        </f:else>
+    </f:if>
+</f:section>
+</html>
