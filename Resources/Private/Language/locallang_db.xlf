@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:blootrue/Resources/Private/Language/locallang_db.xlf" date="2026-09-28T00:00:00Z" product-name="blootrue">
+        <header/>
+        <body>
+            <trans-unit id="ctype.title">
+                <source>BlooTrue widget</source>
+            </trans-unit>
+            <trans-unit id="ctype.description">
+                <source>Your BlooTrue reviews widget, Work Showcase or photo quote form.</source>
+            </trans-unit>
+            <trans-unit id="header">
+                <source>Name (only shown in the backend)</source>
+            </trans-unit>
+            <trans-unit id="widget">
+                <source>Widget</source>
+            </trans-unit>
+            <trans-unit id="widget.description">
+                <source>A widget ID or the whole embed code from your BlooTrue dashboard.</source>
+            </trans-unit>
+            <trans-unit id="picked">
+                <source>Your widgets</source>
+            </trans-unit>
+            <trans-unit id="picked.description">
+                <source>Connect your BlooTrue account in Site Management > BlooTrue to pick a widget here. Or paste a widget ID below.</source>
+            </trans-unit>
+            <trans-unit id="picked.none">
+                <source>- Paste an ID or embed code below instead -</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
